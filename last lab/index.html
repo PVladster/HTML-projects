@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book for cook</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="layout">
+    <header class="header">
+        <h1>Choose your dessert</h1>
+        <h2>Each of them has its magic</h2>
+    </header>
+    <main>
+        <!-- Filters -->
+        <form class="filter">
+            <div class="filter-types">
+
+                <div class="filter-item">
+                    <input type="radio" name="category" id="cake">
+                    <label for="cake">Cakes</label>
+                </div>
+                <div class="filter-item">
+                    <input type="radio" name="category" id="cookies">
+                    <label for="cookies">Cookies</label>
+                </div>
+                <div class="filter-item">
+                    <input type="radio" name="category" id="pastries">
+                    <label for="pastries">Pastries</label>
+                </div>
+                <div class="filter-item">
+                    <input type="radio" name="category" id="tarts">
+                    <label for="tarts">Tarts</label>
+                </div>
+                <div class="filter-item">
+                    <input type="radio" name="category" id="jar-desserts">
+                    <label for="jar-desserts">Jar-desserts</label>
+                </div>
+                <button type="reset" class="reset-button">Reset filters</button>
+            </div>
+
+            <div class="filter-calorie">
+                <label for="calorie">Calorie filter</label>
+                <input
+                    type="range"
+                    name="calorie"
+                    id="calorie"
+                    min="100"
+                    max="600"
+                    value="300">
+                <div class="range-labels">
+                    <span>100 kCal</span>
+                    <span>600 kCal</span>
+                </div>
+            </div>
+
+        </form>
+
+        <!-- Dessert cards -->
+        <section class="cards">
+            
+            <article class="card pastrie">
+                <div class="card-info">
+                    <img
+                        src="img/Black velvet cocoa.jpg"
+                        alt="Chocolate brownies">
+                    <div class="name">
+                        <p>Pastry:</p>
+                        <h3>Black velvet cocoa</h3>
+                    </div>
+                </div>
+                <p class="calorie">Calories in a serving of 445 kCal</p>
+            </article>
+
+            <article class="card pastrie">
+                <div class="card-info">
+                    <img
+                        src="img/Cloud with a crunch.jpg"
+                        alt="Choux pastry with vanilla cream">
+                    <div class="name">
+                        <p>Pastry:</p>
+                        <h3>Cloud with a crunch</h3>
+                    </div>
+                </div>
+                <p class="calorie">Calories in a serving of 315 kCal</p>
+            </article>
+
+            <article class="card jar-dessert">
+                <div class="card-info">
+                    <img
+                        src="img/Cream silk and ruby.jpg"
+                        alt="Red velvet dessert with cream cheese">
+                    <div class="name">
+                        <p>Jar-dessert:</p>
+                        <h3>Cream silk and ruby</h3>
+                    </div>
+                </div>
+
+                <p class="calorie">Calories in a serving of 245 kCal</p>
+            </article>
+
+            <article class="card cake">
+                <div class="card-info">
+                    <img
+                        src="img/Golden beehive.jpg"
+                        alt="Honey cake with cream">
+                    <div class="name">
+                        <p>Cake:</p>
+                        <h3>Golden beehive</h3>
+                    </div>
+                </div>
+                <p class="calorie">Calories in a serving of 335 kCal</p>
+            </article>
+
+            <article class="card jar-dessert">
+                <div class="card-info">
+                    <img
+                        src="img/Italian classic in glass.jpg"
+                        alt="Tiramisu with mascarpone">
+                    <div class="name">
+                        <p>Jar-dessert:</p>
+                        <h3>Italian classic in glass</h3>
+                    </div>
+                </div>
+                <p class="calorie">Calories in a serving of 355 kCal</p>
+            </article>
+
+            <article class="card cookie">
+                <div class="card-info">
+                    <img
+                        src="img/Noise in New York.jpg"
+                        alt="Chocolate cookies">
+                    <div class="name">
+                        <p>Cookie:</p>
+                        <h3>Noise in New York</h3>
+                    </div>
+                </div>
+                <p class="calorie"> Calories in a serving of 455 kCal</p>
+            </article>
+
+            <article class="card cookie">
+                <div class="card-info">
+                    <img
+                        src="img/Paris kiss.jpg"
+                        alt="Almond macarons with raspberry">
+                    <div class="name">
+                        <p>Cookie:</p>
+                        <h3>Paris kiss</h3>
+                    </div>
+                </div>
+                <p class="calorie">Calories in a serving of 435 kCal</p>
+            </article>
+
+            <article class="card cake">
+                <div class="card-info">
+                    <img
+                        src="img/Red velvet of the night.jpg"
+                        alt="Red velvet cake with cream cheese">
+                    <div class="name">
+                        <p>Cake:</p>
+                        <h3>Red velvet of the night</h3>
+                    </div>
+                </div>
+                <p class="calorie">Calories in a serving of 385 kCal</p>
+            </article>
+
+            <article class="card tart">
+                <div class="card-info">
+                    <img
+                        src="img/Solar Citrus.jpg"
+                        alt="Lemon tart with meringue">
+                    <div class="name">
+                        <p>Tart:</p>
+                        <h3>Solar Citrus</h3>
+                    </div>
+                </div>
+                <p class="calorie">Calories in a serving of 320 kCal</p>
+            </article>
+
+            <article class="card tart">
+                <div class="card-info">
+                    <img
+                        src="img/Velvet Gamer.jpg"
+                        alt="Chocolate tart with salted caramel">
+                    <div class="name">
+                        <p>Tart:</p>
+                        <h3>Velvet Gamer</h3>
+                    </div>
+                </div>
+                <p class="calorie">Calories in a serving of 415 kCal</p>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <span class="footer-brand"> Book for cook</span>
+        <span class="footer-copyright">&copy; 2026 VPR</span>
+        <div class="note-contact">
+            <span class="footer-note">A little sweetness for every day</span>
+            <span class="footer-contact">@vpr_cook</span>
+        </div>
+        
+
+    </footer>
+
+</body>
+</html>
