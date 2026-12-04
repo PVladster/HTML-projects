@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en,uk">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,17 +13,34 @@
     <input type="radio" id="grid-view" name="view" checked hidden>
     <input type="radio" id="list-view" name="view" hidden>
 
-    <div class="swi-TypeBlock">
-     <label for="grid-view"><img src="img/filter/grid.png" alt="Grid" class="grid-view"></label>
-     <label for="list-view"><img src="img/filter/list.png" alt="List" class="list-view"></label>
-     </div>
+    <input type="radio" id="filter-all" name="series" checked hidden>
+    <input type="radio" id="filter-autumn" name="series" hidden>
+    <input type="radio" id="filter-ghost" name="series" hidden>
+    <input type="radio" id="filter-sport" name="series" hidden>
+    <input type="radio" id="filter-spring" name="series" hidden>
+    <input type="radio" id="filter-winter" name="series" hidden>
 
-     <div class="products">
+    <div class="controls">
+        <div class="series-filter">
+            <label for="filter-all">All</label>
+            <label for="filter-autumn">Autumn</label>
+            <label for="filter-ghost">Ghost</label>
+            <label for="filter-sport">Sport</label>
+            <label for="filter-spring">Spring</label>
+            <label for="filter-winter">Winter</label>
+        </div>
+        <div class="swi-TypeBlock">
+            <label for="grid-view"><img src="img/filter/grid.png" alt="Grid" class="grid-view"></label>
+            <label for="list-view"><img src="img/filter/list.png" alt="List" class="list-view"></label>
+        </div>
+    </div>
 
-        <div class="product">
+     <div class="products" id="products">
+
+        <div class="product autumn">
             <img src="img/Products/Autumn/books.jpg" alt="Books-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Book Lover</a>
+            <a href="#products" class="product-title">Book Lover</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star1" name="rating" value="5">
@@ -42,10 +59,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product autumn">
             <img src="img/Products/Autumn/magic_pot.jpg" alt="Magic pot-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Stardust Potion</a>
+            <a href="#products" class="product-title">Stardust Potion</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star12" name="rating2" value="5">
@@ -64,10 +81,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product autumn">
             <img src="img/Products/Autumn/pumking.jpg" alt="Pumpkin-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Pumpkin Spice</a>
+            <a href="#products" class="product-title">Pumpkin Spice</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star13" name="rating3" value="5">
@@ -86,10 +103,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product autumn">
             <img src="img/Products/Autumn/squirrle.jpg" alt="Squirrle-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Woodland Squirrel</a>
+            <a href="#products" class="product-title">Woodland Squirrel</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star14" name="rating4" value="5">
@@ -108,10 +125,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product autumn">
             <img src="img/Products/Autumn/witch_cat.jpg" alt="Witch Cat-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Midnight witch</a>
+            <a href="#products" class="product-title">Midnight witch</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star15" name="rating5" value="5">
@@ -130,10 +147,10 @@
             </div>  
         </div>
 
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/bear.jpg" alt="ghost with bear-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Sweet Dreams</a>
+            <a href="#products" class="product-title">Sweet Dreams</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star16" name="rating6" value="5">
@@ -148,14 +165,14 @@
                <label for="star56">★</label>
             </div>
             <p>Price: 990грн</p>
-            <p class="product-description">Сонне привидіння в рожевій шапочці обіймаєведмедика.<br>Чашка для ніжності та повільних вечорів</p>
+            <p class="product-description">Сонне привидіння в рожевій шапочці обіймає ведмедика.<br>Чашка для ніжності та повільних вечорів</p>
             </div>
         </div>
 
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/books.jpg" alt="ghost with books-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Good Stories</a>
+            <a href="#products" class="product-title">Good Stories</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star17" name="rating7" value="5">
@@ -174,10 +191,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/bow.jpg" alt="ghost with bow-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Pink Bow Ghost</a>
+            <a href="#products" class="product-title">Pink Bow Ghost</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star18" name="rating8" value="5">
@@ -196,10 +213,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/coffee.jpg" alt="ghost coffee-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Coffee Ghost</a>
+            <a href="#products" class="product-title">Coffee Ghost</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star19" name="rating9" value="5">
@@ -218,10 +235,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/love.jpg" alt="ghost love-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Love Ghost</a>
+            <a href="#products" class="product-title">Love Ghost</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star110" name="rating10" value="5">
@@ -240,10 +257,10 @@
             </div>
         </div>
         
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/moon.jpg" alt="ghost moon-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">MoonLight Spirit</a>
+            <a href="#products" class="product-title">MoonLight Spirit</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star111" name="rating11" value="5">
@@ -262,10 +279,10 @@
             </div>
         </div>
         
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/pumking.jpg" alt="ghost with pumking-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Pumking Boo</a>
+            <a href="#products" class="product-title">Pumking Boo</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star112" name="rating12" value="5">
@@ -284,10 +301,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/star.jpg" alt="ghost with star-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Wish Upon a Star</a>
+            <a href="#products" class="product-title">Wish Upon a Star</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star113" name="rating13" value="5">
@@ -302,14 +319,14 @@
                <label for="star513">★</label>
             </div>
             <p>Price: 1400грн</p>
-            <p class="product-description">У маленьких ручках привида сяє золотазірка.<br> Нехай кожен ранок нагадує про великі мрії</p>
+            <p class="product-description">У маленьких ручках привида сяє золота зірка.<br> Нехай кожен ранок нагадує про великі мрії</p>
             </div>
         </div>
 
-        <div class="product">
+        <div class="product ghost">
             <img src="img/Products/Ghost/sun.jpg" alt="ghost sun-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Sunny Spirit</a>
+            <a href="#products" class="product-title">Sunny Spirit</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star114" name="rating14" value="5">
@@ -328,10 +345,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product sport">
             <img src="img/Products/Sport/ballet.jpg" alt="ballet-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Ballet</a>
+            <a href="#products" class="product-title">Ballet</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star115" name="rating15" value="5">
@@ -350,10 +367,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product sport">
             <img src="img/Products/Sport/basketball.jpg" alt="basketball-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Basketball Vibes</a>
+            <a href="#products" class="product-title">Basketball Vibes</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star116" name="rating16" value="5">
@@ -372,10 +389,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product sport">
             <img src="img/Products/Sport/drive.jpg" alt="drive-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Racing Spirit</a>
+            <a href="#products" class="product-title">Racing Spirit</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star117" name="rating17" value="5">
@@ -390,14 +407,14 @@
                <label for="star517">★</label>
             </div>
             <p>Price: 1300грн</p>
-            <p class="product-description">Швидкість, азарт і жага перемоги в кожнійдеталі.<br> Для тих, хто любить перегони й прагне бути першим.</p>
+            <p class="product-description">Швидкість, азарт і жага перемоги в кожній деталі.<br> Для тих, хто любить перегони й прагне бути першим.</p>
             </div>
         </div>
 
-        <div class="product">
+        <div class="product sport">
             <img src="img/Products/Sport/football.jpg" alt="football-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Football Passion</a>
+            <a href="#products" class="product-title">Football Passion</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star118" name="rating18" value="5">
@@ -416,10 +433,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product sport">
             <img src="img/Products/Sport/swim.jpg" alt="swim-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Blue Lane</a>
+            <a href="#products" class="product-title">Blue Lane</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star119" name="rating19" value="5">
@@ -438,10 +455,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product sport">
             <img src="img/Products/Sport/tennis.jpg" alt="tennis-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Tennis Point</a>
+            <a href="#products" class="product-title">Tennis Point</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star120" name="rating20" value="5">
@@ -460,10 +477,10 @@
             </div>
         </div>
         
-        <div class="product">
+        <div class="product spring">
             <img src="img/Products/Spring/caramel.jpg" alt="caramel-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Caramel Cloud</a>
+            <a href="#products" class="product-title">Caramel Cloud</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star121" name="rating21" value="5">
@@ -482,10 +499,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product spring">
             <img src="img/Products/Spring/flower_fox.jpg" alt="flower fox-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Fox Blossom</a>
+            <a href="#products" class="product-title">Fox Blossom</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star122" name="rating22" value="5">
@@ -504,10 +521,10 @@
             </div>
         </div>
         
-        <div class="product">
+        <div class="product spring">
             <img src="img/Products/Spring/flower_melt.jpg" alt="flower melt-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Schizanthus Bloom</a>
+            <a href="#products" class="product-title">Schizanthus Bloom</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star123" name="rating23" value="5">
@@ -526,10 +543,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product spring">
             <img src="img/Products/Spring/flower_valley.jpg" alt="flower with valley-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Lily of the Valley</a>
+            <a href="#products" class="product-title">Lily of the Valley</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star124" name="rating24" value="5">
@@ -548,10 +565,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product spring">
             <img src="img/Products/Spring/perl.jpg" alt="perl-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Perl Dream</a>
+            <a href="#products" class="product-title">Perl Dream</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star125" name="rating25" value="5">
@@ -570,10 +587,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product spring">
             <img src="img/Products/Spring/tulip.jpg" alt="tulip-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Tulip Grace</a>
+            <a href="#products" class="product-title">Tulip Grace</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star126" name="rating26" value="5">
@@ -592,10 +609,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product spring">
             <img src="img/Products/Spring/wave.jpg" alt="wave-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Azure Wave</a>
+            <a href="#products" class="product-title">Azure Wave</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star127" name="rating27" value="5">
@@ -614,10 +631,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product spring">
             <img src="img/Products/Spring/window.jpg" alt="window-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title ">Little Window</a>
+            <a href="#products" class="product-title ">Little Window</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star128" name="rating28" value="5">
@@ -636,10 +653,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product winter">
             <img src="img/Products/Winter/box.jpg" alt="box-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Gift Ribbon</a>
+            <a href="#products" class="product-title">Gift Ribbon</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star129" name="rating29" value="5">
@@ -658,10 +675,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product winter">
             <img src="img/Products/Winter/box_w__deer.jpg" alt="box with deer-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title ">Reindeer Surprise</a>
+            <a href="#products" class="product-title ">Reindeer Surprise</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star130" name="rating30" value="5">
@@ -680,10 +697,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product winter">
             <img src="img/Products/Winter/box_w_red_bow.jpg" alt="box with red bow-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Wrapped in Love</a>
+            <a href="#products" class="product-title">Wrapped in Love</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star131" name="rating31" value="5">
@@ -702,10 +719,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product winter">
             <img src="img/Products/Winter/gnome.jpg" alt="gnome-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Winter Gnome</a>
+            <a href="#products" class="product-title">Winter Gnome</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star132" name="rating32" value="5">
@@ -724,10 +741,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product winter">
             <img src="img/Products/Winter/snowman.jpg" alt="snowman-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Snowy Hug</a>
+            <a href="#products" class="product-title">Snowy Hug</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star133" name="rating33" value="5">
@@ -746,10 +763,10 @@
             </div>
         </div>
 
-        <div class="product">
+        <div class="product winter">
             <img src="img/Products/Winter/tree.jpg" alt="tree-mug">
             <div class="product-info">
-            <a href="product.html" class="product-title">Christmas Teddy</a>
+            <a href="#products" class="product-title">Christmas Teddy</a>
             <p class="category">Mugiverse</p>
             <div class="rating">
                <input type="radio" id="star134" name="rating34" value="5">
