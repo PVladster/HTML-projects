@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Oswald:wght@300;400&display=swap");
+
+* { box-sizing: border-box; }
+
+html {
+  background: #2c0106;
+  font: 300 15px/1.5 "Montserrat", sans-serif;
+}
+
+body {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  padding: 1.4rem 1rem;
+  background: #fff;
+  color: #5b1c23;
+  font: 700 1.40rem/1.2 "Oswald", sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+body > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+body > ul > li {
+  display: inline-block;
+  width: 100%;
+  break-inside: avoid;
+  margin: 0 0 1rem;
+  padding: 1.15rem;
+  background: #fff;
+  color: #5b1c23;
+  font: 500 1.25rem/1.2 "Oswald", sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+body > ul > li:has(> a) { padding: 0; }
+
+ol, ul ul {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+  font: 400 0.88rem/1.4 "Montserrat", sans-serif;
+  text-transform: none;
+}
+
+a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.55rem 0.8rem;
+  background: #faf5f5;
+  border: 1px solid #e2d1d3;
+  color: #241416;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  transition: 0.18s ease;
+}
+
+body > ul > li > a {
+  padding: 1.15rem;
+  background: #fff;
+  border: 0;
+}
+
+a::after { content: "→"; opacity: 0.6; }
+a:visited { background: #f0e2e4; border-color: #d2b4b8; color: #7a353e; }
+a:hover { background: #5b1c23; border-color: #5b1c23; color: #fff; }
+a:hover::after { opacity: 1; }
+a:focus-visible { outline: 2px solid #b5535e; outline-offset: 2px; }

@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #28192a 0%, #18131a 100%);
+}
+h1 {
+    text-align: center;
+    font-size: clamp(2.2rem, 7vw, 5rem);
+    color: #fff;
+}
+hr {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.controls {
+    text-align: center;
+    margin: 16px 0;
+}
+
+.series-filter {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 6px 12px;
+}
+
+.series-filter label {
+    display: inline-block;
+    margin: 4px;
+    padding: 8px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.series-filter label:hover {
+    border-color: rgb(169, 2, 169);
+    color: rgb(169, 2, 169);
+}
+
+#filter-all:checked ~ .controls label[for="filter-all"],
+#filter-autumn:checked ~ .controls label[for="filter-autumn"],
+#filter-ghost:checked ~ .controls label[for="filter-ghost"],
+#filter-sport:checked ~ .controls label[for="filter-sport"],
+#filter-spring:checked ~ .controls label[for="filter-spring"],
+#filter-winter:checked ~ .controls label[for="filter-winter"] {
+    background-color: rgb(169, 2, 169);
+    border-color: rgb(169, 2, 169);
+    color: #fff;
+}
+
+.swi-TypeBlock {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 6px 12px;
+}
+
+.swi-TypeBlock label {
+    display: inline-block;
+    vertical-align: middle;
+    box-sizing: border-box;
+    width: 56px;
+    height: 56px;
+    margin: 0 4px;
+    padding: 8px;
+    overflow: hidden;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.grid-view,
+.list-view {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.list-view {
+    transform: scale(1.35);
+}
+
+#grid-view:checked ~ .controls label[for="grid-view"],
+#list-view:checked ~ .controls label[for="list-view"] {
+    border-color: rgb(169, 2, 169);
+    background-color: #f6e8f6;
+}
+
+.rating {
+    direction: rtl;
+    text-align: left;
+}
+.rating input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+.rating label {
+    display: inline-block;
+    font-size: 28px;
+    color: #ccc;
+    cursor: pointer;
+}
+.rating label:hover ~ label,
+.rating input:checked ~ label {
+    color: gold;
+}
+
+#list-view:checked ~ .products .product {
+    display: block;
+    width: calc(100% - 20px);
+    min-height: 0;
+    text-align: left;
+}
+#list-view:checked ~ .products .product img {
+    display: inline-block;
+    width: 30%;
+    height: 260px;
+    vertical-align: top;
+}
+#list-view:checked ~ .products .product-info {
+    display: inline-block;
+    width: 65%;
+    padding-left: 20px;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+#list-view:checked ~ .products .product-title,
+#list-view:checked ~ .products .category {
+    display: block;
+    text-align: left;
+}
+#list-view:checked ~ .products .product-description {
+    height: auto;
+    max-height: none;
+    overflow: visible;
+}
+
+#filter-autumn:checked ~ .products .product:not(.autumn),
+#filter-ghost:checked ~ .products .product:not(.ghost),
+#filter-sport:checked ~ .products .product:not(.sport),
+#filter-spring:checked ~ .products .product:not(.spring),
+#filter-winter:checked ~ .products .product:not(.winter) {
+    display: none;
+}
+
+.products {
+    text-align: center;
+}
+p {
+    text-align: left;
+}
+.product-info > p:not(.category):not(.product-description) {
+    font-weight: 700;
+    color: #222;
+}
+.product .product-description {
+    text-align: left;
+    font-size: 20px;
+    line-height: 24px;
+    height: 96px;
+    overflow: hidden;
+}
+.product-title {
+    color: rgb(169, 2, 169);
+    text-decoration: none;
+    text-align: center;
+    font-size: 30px;
+    display: block;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+.product-title:hover {
+    color: rgb(1, 46, 65);
+}
+.product .category {
+    text-align: center;
+    transition: letter-spacing 0.7s ease;
+}
+.product .category:hover {
+    letter-spacing: 2px;
+}
+.product {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+    min-height: 550px;
+    width: calc(100% / 3 - 30px);
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    margin: 10px;
+    transition: box-shadow 0.3s ease;
+}
+.product:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+.product img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 6px;
+    transition: transform 0.7s ease;
+}
+.product img:hover {
+    transform: scale(1.04);
+}
+
+@media (min-width: 1025px) {
+    .product {
+        width: calc(23% - 30px);
+    }
+}
+@media (max-width: 600px) {
+    .product {
+        width: calc(90% - 30px);
+    }
+
+    #list-view:checked ~ .products .product img {
+        width: 100%;
+        display: block;
+    }
+    #list-view:checked ~ .products .product-info {
+        width: 100%;
+        padding-left: 0;
+        display: block;
+    }
+}
